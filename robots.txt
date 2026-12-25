@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://personalbusiness7355-maker.github.io/sixer-live-download/sitemap.xml
